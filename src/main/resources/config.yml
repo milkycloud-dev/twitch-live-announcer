@@ -1,0 +1,49 @@
+# Как часто проверять Twitch (секунды, не меньше 30)
+check-interval-seconds: 90
+
+# Как часто писать в чат, пока кто-то в эфире (секунды, не меньше 30)
+announce-interval-seconds: 300
+
+# Не слать анонсы, если на сервере никого нет
+announce-only-when-players-online: true
+
+# Сразу после проверки слать анонс, если стрим только что начался
+announce-on-went-live: true
+
+messages:
+  # &-коды поддерживаются. Плейсхолдеры:
+  # %name%: имя одного стримера
+  # %names%: список через names-join, каждое имя кликабельно
+  # %click%: цветная кликабельная кнопка
+  prefix: "&5✦ &r"
+  single: "%name% стримит тут %click%"
+  multiple: "%names% стримят! %click%"
+  names-join: " и "
+  click-single: "ТЫК!"
+  click-multiple: "Нажми чтобы перейти на твич!"
+  # LIGHT_PURPLE / DARK_PURPLE / AQUA / GOLD / ...
+  click-color: LIGHT_PURPLE
+  click-bold: true
+  click-underline: true
+  # Текст при наведении на кнопку или имя
+  hover-url: "%url%"
+  hover-multi: "Стримы:%urls%"
+
+# Список стримеров, можно добавлять сколько угодно
+streamers:
+  - id: example
+    display-name: "Example"
+    twitch-login: "example_channel"
+    url: "https://www.twitch.tv/example_channel"
+    enabled: false
+
+# Twitch API
+# mode: auto: Helix, если заданы ключи, иначе DecAPI (без ключей)
+#       helix: только Helix (нужны client-id и client-secret)
+#       decapi: только публичный DecAPI
+twitch:
+  mode: auto
+  client-id: ""
+  client-secret: ""
+  # Таймаут HTTP-запросов (мс)
+  timeout-ms: 8000

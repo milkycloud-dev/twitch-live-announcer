@@ -1,0 +1,20 @@
+name: StreamAnnounce
+version: 1.0.0
+main: com.notebuns.streamannounce.StreamAnnounce
+api-version: '1.21'
+author: milkycloud-dev
+website: https://github.com/milkycloud-dev/twitch-live-announcer
+description: Announces live Twitch streamers in Minecraft chat with clickable links.
+commands:
+  streamannounce:
+    description: Reload config or force a Twitch check
+    usage: /streamannounce <reload|check|status>
+    aliases: [sa, stream]
+    permission: streamannounce.admin
+permissions:
+  streamannounce.admin:
+    description: Manage StreamAnnounce
+    default: op
+  streamannounce.see:
+    description: Receive stream live announcements
+    default: true
