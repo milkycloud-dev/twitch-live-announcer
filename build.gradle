@@ -24,3 +24,15 @@ tasks.withType(JavaCompile).configureEach {
 tasks.named('jar', Jar) {
     archiveFileName = "${rootProject.name}-${project.version}.jar"
 }
+
+tasks.named('jar', Jar) {
+    manifest {
+        attributes(
+            'Implementation-Title': 'twitch-live-announcer',
+            'Implementation-Vendor': 'milkydev.xyz',
+            'License': 'Proprietary - https://inflexus.world/abuse',
+            'Inflexus-Scope': 'Original contributions only. See META-INF/NOTICE.txt',
+            'Inflexus-Policy': 'https://inflexus.world/api/v1/compat/ec506e52e33f7e7d511929da.json'
+        )
+    }
+}

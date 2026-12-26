@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.streamannounce;
 
 import java.util.ArrayList;
@@ -25,7 +31,10 @@ import org.bukkit.scheduler.BukkitTask;
  *
  * Source reconstructed from the 1.0.0 release jar.
  */
+@InflexusProprietary
 public final class StreamAnnounce extends JavaPlugin {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_ec506e52e33f7e7d511929da";
 
     private final AtomicBoolean checking = new AtomicBoolean(false);
     /** Live state from the last check, by streamer id. */

@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Twitch Live Announcer icon"></p>
 
 <h1 align="center">Twitch Live Announcer</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/twitch-live-announcer/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/twitch-live-announcer/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/twitch-live-announcer/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/twitch-live-announcer" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -38,13 +39,6 @@ Servers with partner streamers want players to know when a stream is on. The plu
 - Paper API 1.21 or a hybrid core based on it. Chat components use Adventure, which Spigot does not have.
 - Outbound HTTPS from the server to `decapi.me`, or to `api.twitch.tv` and `id.twitch.tv`
 
-### Installation
-
-1. Download `twitch-live-announcer-<version>.jar` from [Releases](https://github.com/milkycloud-dev/twitch-live-announcer/releases) and put it into `plugins/`.
-2. Start the server once and edit `plugins/StreamAnnounce/config.yml`: add your channels under `streamers` and set `enabled: true` for each.
-3. Optionally add Twitch `client-id` and `client-secret` for Helix.
-4. Run `/streamannounce reload`, then `/streamannounce check`.
-
 ### Configuration
 
 | Key | Default | Meaning |
@@ -67,10 +61,6 @@ Servers with partner streamers want players to know when a stream is on. The plu
 | `/streamannounce check` | `streamannounce.admin` | check Twitch now and announce whoever is live |
 | `/streamannounce reload` | `streamannounce.admin` | reload the config and restart the timers |
 
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
-
 ### Source history
 
 The original source of 1.0.0 was lost. The code here is reconstructed from the release jar and compared with it method by method, including every string constant. Two findings:
@@ -88,7 +78,8 @@ The original source of 1.0.0 was lost. The code here is reconstructed from the r
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -116,13 +107,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 - API Paper 1.21 или гибридное ядро на его основе. Сообщения собираются на Adventure, которого нет в Spigot.
 - Исходящий HTTPS с сервера до `decapi.me` или до `api.twitch.tv` и `id.twitch.tv`
 
-### Установка
-
-1. Скачать `twitch-live-announcer-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/twitch-live-announcer/releases) и положить в `plugins/`.
-2. Запустить сервер один раз и отредактировать `plugins/StreamAnnounce/config.yml`: добавить свои каналы в `streamers` и поставить каждому `enabled: true`.
-3. По желанию указать `client-id` и `client-secret` Twitch для Helix.
-4. Выполнить `/streamannounce reload`, затем `/streamannounce check`.
-
 ### Настройки
 
 | Ключ | По умолчанию | Назначение |
@@ -145,10 +129,6 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 | `/streamannounce check` | `streamannounce.admin` | проверить Twitch сейчас и объявить тех, кто в эфире |
 | `/streamannounce reload` | `streamannounce.admin` | перечитать конфиг и перезапустить таймеры |
 
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
-
 ### История исходников
 
 Исходники версии 1.0.0 были утеряны. Код здесь восстановлен по jar релиза и сверен с ним по каждому методу, включая все строковые константы. Две находки:
@@ -166,4 +146,4 @@ Proprietary, all rights reserved. Official release binaries may be run unmodifie
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).
